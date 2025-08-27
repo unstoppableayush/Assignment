@@ -1,0 +1,16 @@
+{
+  "name": "assignment-api-trigger",
+  "version": "1.0.0",
+  "description": "Express server that triggers a Vonage SMS API call every hour using node-cron.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+  "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+  "node-cron": "^4.2.1"
+  }
+}
